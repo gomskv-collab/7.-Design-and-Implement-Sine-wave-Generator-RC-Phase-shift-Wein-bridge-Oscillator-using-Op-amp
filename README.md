@@ -63,14 +63,14 @@ Rf = 15K *2=30KΩ
 3.	Measure the output wave frequency and amplitude.
 
 
-  **CIRCUIT DIAGRAM**
+  **CIRCUIT DIAGRAM** &   **TABULATION:**
+<img width="953" height="1600" alt="image" src="https://github.com/user-attachments/assets/9d84b29f-55d5-459d-80ba-092016327fe0" />
+<img width="1024" height="1600" alt="image" src="https://github.com/user-attachments/assets/f65e884a-4bd7-43d7-8649-0984378151b5" />
 
 
   **MODEL GRAPH:**
 
-
-  **TABULATION:**
- 
+<img width="1225" height="1600" alt="image" src="https://github.com/user-attachments/assets/ceb59142-2c83-4b9b-9b5f-23a281de22d7" />
 
 
 
